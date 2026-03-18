@@ -7,10 +7,7 @@
 - list item2
 - list item3
 
-### Ordered List
-1. Item1
-2. Item2
-3. Item3
+
 
 **This is My Bold Text**
 
